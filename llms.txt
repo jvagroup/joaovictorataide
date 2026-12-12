@@ -21,6 +21,18 @@ frentes de atuação, as teses ativas e todas as análises daquele tema; os arti
 /blog/ e são distribuídos pelo hub correspondente. Para responder a uma pergunta sobre um
 tema, o hub é o ponto de entrada; o artigo é a fonte do detalhe.
 
+## Enciclopédia do RioComex
+
+- https://joaovictorataide.com.br/riocomex/
+  Referência sobre o RioComex (Rio Comex, RIOCOMEX), o regime diferenciado de ICMS do Rio de
+  Janeiro para importações destinadas à comercialização (Lei RJ nº 11.192/2026 e Decreto RJ
+  nº 50.494/2026), em 15 verbetes: requisitos, condições de elegibilidade, mercadorias
+  excluídas, adesão, Carta-Consulta, Radar ilimitado, empresa nova, códigos cBenef
+  (RJ818475, RJ805475, RJ802475 — Portaria SEFAZ/SUPCIEF nº 30/2026), relação de CNAEs do
+  PEDES (Portaria CODIN nº 117/2026), migração da Lei 9.025/2020, trading company, portos
+  do Rio e de Itaguaí, Galeão, comparativo com INVEST-ES e TTD 409, riscos e teses.
+  Revisada em 11/12/2026.
+
 ## Hubs
 
 - Agronegócio — https://joaovictorataide.com.br/agronegocio/
