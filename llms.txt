@@ -1,17 +1,18 @@
 # João Victor Ataíde — Advocacia Tributária
 
-> Advogado tributarista, sediado no Rio de Janeiro. Atuação em todo o território
-> nacional e conselheiro para operações no exterior. Atuação desde 2009. Direito tributário, aduaneiro, marítimo,
-> agronegócio e planejamento patrimonial e sucessório internacional.
+> Escritório de advocacia tributária, aduaneira, patrimonial, óleo e gás no Rio de Janeiro
+> (Barra da Tijuca), com clientes em todo o Brasil e no exterior. Advogado desde 2009.
+> Direito tributário, aduaneiro e comércio exterior, marítimo e portuário, petróleo e gás,
+> agronegócio, imobiliário, saúde e planejamento patrimonial e sucessório internacional.
 
 ## Sobre o autor
 
-- João Victor Ataíde — OAB/RJ. Av. das Américas 4.200, sala 305 — Barra da Tijuca, Rio de Janeiro/RJ, CEP 22640-102.
+- João Victor Ataíde, advogado desde 2009. Escritório na Av. das Américas, 4.200, sala 305, Barra da Tijuca, Rio de Janeiro/RJ, CEP 22640-102, com clientes em todo o Brasil e no exterior. Atendimento no escritório somente com agendamento prévio; também por videochamada.
 - Mestre em Economia e Gestão Empresarial (UCAM).
-- Especialista em Tributação Internacional — Vale/UERJ (2015).
-- Especialista em Tributos para o Agronegócio (2022).
-- Especialista em Comércio Exterior — ESA/RJ.
-- Conselheiro do Grupo Brasil Export. Professor no Verbo Jurídico e no Passe Exame de Ordem.
+- Especialista em Direito Tributário (UCAM), em Direito Aduaneiro (ESA, Escola Superior de Advocacia), em Comércio Exterior (ESA/RJ), em Tributos para o Agronegócio (FB Treinamentos) e em Tributação Internacional (Vale/UERJ).
+- Conselheiro do Grupo Brasil Export. Membro dos Comitês Técnicos de Descomissionamento e de Integridade e Corrosão da SOBENA (Sociedade Brasileira de Engenharia Naval).
+- Professor no Verbo Jurídico e no Passe Exame de Ordem.
+- Perfil completo: https://joaovictorataide.com.br/sobre/
 - Contato: https://wa.me/5521996550865 · joaovictor@joaovictorataide.com.br
 
 ## Como o site está organizado
@@ -30,8 +31,26 @@ tema, o hub é o ponto de entrada; o artigo é a fonte do detalhe.
   excluídas, adesão, Carta-Consulta, Radar ilimitado, empresa nova, códigos cBenef
   (RJ818475, RJ805475, RJ802475 — Portaria SEFAZ/SUPCIEF nº 30/2026), relação de CNAEs do
   PEDES (Portaria CODIN nº 117/2026), migração da Lei 9.025/2020, trading company, portos
-  do Rio e de Itaguaí, Galeão, comparativo com INVEST-ES e TTD 409, riscos e teses.
-  Revisada em 11/12/2026.
+  do Rio e de Itaguaí, Galeão, comparativo com INVEST-ES e TTD 409, riscos e teses,
+  e o que muda em 2027 (CBS no lugar do PIS e da Cofins na importação, IPI zerado,
+  Imposto Seletivo; ICMS e RioComex sem mudança até 2028, redução de 2029 a 2032).
+  Revisada em 14/12/2026.
+
+## Enciclopédia da Reforma Tributária
+
+- https://joaovictorataide.com.br/reforma-tributaria/
+  Referência sobre a reforma tributária do consumo (EC 132/2023, LC 214/2025 e LC 227/2026):
+  transição de 2026 a 2033 ano a ano, o que muda em 2027, Comitê Gestor do IBS, cashback,
+  alíquotas, split payment, Imposto Seletivo (MP 1.399/2026) e efeitos por setor, em 16 verbetes.
+  Revisada em 14/12/2026.
+
+## Publicações do autor
+
+- https://joaovictorataide.com.br/publicacoes/
+  Capítulo "Descomissionamento de Embarcações e Unidades Offshore no Brasil" no livro coletivo "Comércio Exterior e Direito Aduaneiro" (GEDMA, Caput Libris, lançado em 25/11/2026) e artigos
+  publicados fora do site: "A necessidade de um Repetro para o descomissionamento" (Portos e Navios, 27/08/2026),
+  "A Lei da Mobilidade Urbana: suas primeiras impressões que suscitam debates" (Conjur, 16/02/2012) e
+  "A remuneração do serviço de iluminação pública" (Revista da EMARF, volume 11, março de 2009).
 
 ## Hubs
 
@@ -50,6 +69,10 @@ tema, o hub é o ponto de entrada; o artigo é a fonte do detalhe.
   payment, auto de infração, contencioso na DRJ e no CARF, execução fiscal, redirecionamento
   ao sócio, transação tributária e teses de recuperação.
 
+- Programa de ICMS do Rio de Janeiro (LC 234/2026) — https://joaovictorataide.com.br/blog/programa-icms-rio-de-janeiro-lc-234-2026.html
+  Desconto de 95% em juros e multas de ICMS com fato gerador até 30/04/2026, pagamento à vista,
+  adesão até 23/12/2026 na SEFAZ-RJ ou na PGE-RJ; regime próprio para petróleo e gás.
+
 - Internacional — https://joaovictorataide.com.br/internacional/
   Estrutura e renda no exterior: regras CFC da Lei 14.754/2023, tributação de dividendos e
   remessas da Lei 15.270/2025, escolha de jurisdição na Europa, saída definitiva do Brasil e
@@ -63,8 +86,51 @@ tema, o hub é o ponto de entrada; o artigo é a fonte do detalhe.
   Setor naval, portuário e offshore: afretamento e IRRF sobre remessas, REB, REPETRO,
   REPORTO, cabotagem, AFRMM, descomissionamento e reciclagem naval.
 
-Tributação de médicos e imobiliário ainda não têm hub próprio; seus artigos estão no
-índice do blog.
+- Engenharia portuária — https://joaovictorataide.com.br/maritimidade/engenharia-portuaria/
+  Empresas de engenharia portuária: reequilíbrio de contratos na reforma, IBS e CBS,
+  ISS de obra e dragagem, retenções, REIDI e REPORTO.
+
+- Praticagem — https://joaovictorataide.com.br/maritimidade/praticagem/
+  Práticos, sociedades de praticagem, armadores e agências: Lei 14.813/2024, preço (art. 15-A),
+  ISS, IBS e CBS (inclusive navio estrangeiro) e tributação do prático e dos dividendos.
+  · Nova lei da praticagem: https://joaovictorataide.com.br/blog/nova-lei-praticagem-14813-2024-o-que-mudou.html
+    Lei 14.813/2024 explicada: natureza privada do serviço, escala de rodízio única, obrigatoriedade acima de 500 AB, Certificado de Isenção e preço livre com fixação excepcional.
+  · Preço da praticagem: https://joaovictorataide.com.br/blog/preco-praticagem-fixacao-marinha-art-15a.html
+    Art. 15-A da Lei 9.537/1997: preço livre, fixação excepcional pela Marinha por até 12 meses, comissão paritária com a ANTAQ e o precedente do STJ (REsp 1.662.196).
+  · Praticagem no IBS e na CBS: https://joaovictorataide.com.br/blog/praticagem-ibs-cbs-reforma-tributaria-navio-estrangeiro.html
+    Praticagem na LC 214/2025: local da operação (art. 11, V), calendário 2026 a 2033, crédito do armador brasileiro e o debate sobre exportação para navio estrangeiro (art. 80).
+  · Tributação do prático: https://joaovictorataide.com.br/blog/tributacao-pratico-sociedade-praticagem-irpf-dividendos.html
+    Tributação do prático e da sociedade de praticagem: IRPF, lucro presumido com a LC 224/2025, ISS por receita, retenção de 10% sobre dividendos e IRPF mínimo da Lei 15.270/2025.
+
+- Petróleo e gás — https://joaovictorataide.com.br/petroleo-e-gas/
+  Operadoras e fornecedores de petróleo e gás: REPETRO, IBS e CBS no art. 93 da
+  LC 214/2025, Imposto Seletivo na extração, ICMS, ISS offshore e descomissionamento.
+
+- Imobiliário — https://joaovictorataide.com.br/imobiliario/
+  Operações imobiliárias: ITBI e o Tema 796, ganho de capital na venda, holding de
+  locação, incorporação, compra de imóvel da PGFN e o regime específico de bens imóveis
+  da LC 214/2025.
+
+- Tributário médico — https://joaovictorataide.com.br/tributario-medico/
+  Médicos, clínicas e sociedades médicas: escolha de regime, equiparação hospitalar e o
+  Tema 217 do STJ, ISS de sociedade uniprofissional e transição para IBS e CBS.
+
+## Atendimento por praça
+
+Páginas sobre a realidade tributária, imobiliária ou portuária de cada localidade atendida (o escritório fica no Rio de Janeiro e atende essas praças à distância).
+
+- Agronegócio em Goiás: Rio Verde https://joaovictorataide.com.br/blog/advogado-tributarista-agro-rio-verde-goias.html · Jataí https://joaovictorataide.com.br/blog/advogado-tributarista-agro-jatai-goias.html · Mineiros https://joaovictorataide.com.br/blog/advogado-tributarista-agro-mineiros-goias.html · Montividiu https://joaovictorataide.com.br/blog/advogado-tributarista-agro-montividiu-goias.html · Santa Helena de Goiás https://joaovictorataide.com.br/blog/advogado-tributarista-agro-santa-helena-de-goias.html · Quirinópolis https://joaovictorataide.com.br/blog/advogado-tributarista-agro-quirinopolis-goias.html · Chapadão do Céu https://joaovictorataide.com.br/blog/advogado-tributarista-agro-chapadao-do-ceu-goias.html · Catalão https://joaovictorataide.com.br/blog/advogado-tributarista-agro-catalao-goias.html · Cristalina https://joaovictorataide.com.br/blog/advogado-tributarista-agro-cristalina-goias.html · Goiatuba https://joaovictorataide.com.br/blog/advogado-tributarista-agro-goiatuba-goias.html · Itumbiara https://joaovictorataide.com.br/blog/advogado-tributarista-agro-itumbiara-goias.html · Piracanjuba https://joaovictorataide.com.br/blog/advogado-tributarista-agro-piracanjuba-goias.html · Porangatu https://joaovictorataide.com.br/blog/advogado-tributarista-agro-porangatu-goias.html · São Miguel do Araguaia https://joaovictorataide.com.br/blog/advogado-tributarista-agro-sao-miguel-do-araguaia-goias.html
+- Agronegócio em Sergipe: Itabaiana https://joaovictorataide.com.br/blog/advogado-tributarista-agro-itabaiana-sergipe.html · Frei Paulo https://joaovictorataide.com.br/blog/advogado-tributarista-agro-frei-paulo-sergipe.html · Lagarto https://joaovictorataide.com.br/blog/advogado-tributarista-agro-lagarto-sergipe.html
+- Holding familiar e ITCMD em Aracaju (Jardins): https://joaovictorataide.com.br/blog/aracaju-jardins-holding-familiar-itcmd-sergipe.html
+- Imóveis no litoral do Ceará: Preá https://joaovictorataide.com.br/blog/advogado-imobiliario-prea-cruz-ce.html · Jericoacoara https://joaovictorataide.com.br/blog/advogado-imobiliario-jericoacoara-ce.html · Icaraí de Amontada https://joaovictorataide.com.br/blog/advogado-imobiliario-icarai-de-amontada-ce.html · Cumbuco https://joaovictorataide.com.br/blog/advogado-imobiliario-cumbuco-ce.html · Taíba https://joaovictorataide.com.br/blog/advogado-imobiliario-taiba-ce.html
+- Portos e tributos no Ceará: Fortaleza, marítimo e portuário https://joaovictorataide.com.br/blog/advogado-maritimo-fortaleza-ce.html · Pecém https://joaovictorataide.com.br/blog/advogado-portuario-pecem-ce.html · Fortaleza, tributário https://joaovictorataide.com.br/blog/advogado-tributarista-fortaleza-ce.html
+
+## Notícias
+
+- https://joaovictorataide.com.br/noticias/
+  Boletim Tributário: notas curtas e datadas sobre mudanças de lei, regulamento e
+  jurisprudência; cada uma leva à análise completa no blog.
+- Feed RSS: https://joaovictorataide.com.br/noticias/feed.xml
 
 ## Fronteiras entre os silos
 
@@ -82,6 +148,8 @@ Para evitar atribuição errada do tema ao hub errado:
 - Home: https://joaovictorataide.com.br/
 - Blog (índice por silo): https://joaovictorataide.com.br/blog/
 - Sobre: https://joaovictorataide.com.br/sobre/
+- Notícias: https://joaovictorataide.com.br/noticias/
+- Rio Innovation Week: https://joaovictorataide.com.br/riw/
 - Sitemap: https://joaovictorataide.com.br/sitemap.xml
 
 ## Análises de referência
@@ -92,7 +160,15 @@ Para evitar atribuição errada do tema ao hub errado:
 - Tributação da agroindústria: https://joaovictorataide.com.br/blog/tributacao-agroindustria-saldo-credor.html
 - Doação, testamento, inventário ou holding: https://joaovictorataide.com.br/blog/doacao-testamento-inventario-holding-comparativo.html
 - Execução fiscal — guia de defesa: https://joaovictorataide.com.br/blog/execucao-fiscal-guia-completo-defesa.html
-- Reforma tributária para empresas: https://joaovictorataide.com.br/blog/reforma-tributaria-empresas-2026-o-que-mudou.html
+- Prescrição da dívida ativa: https://joaovictorataide.com.br/blog/prescricao-divida-ativa-execucao-fiscal-prazo.html
+  Prazo de 5 anos (art. 174 do CTN), o que interrompe a contagem, prescrição intercorrente (Tema 566 do STJ) e como alegar.
+- Protesto de CDA: https://joaovictorataide.com.br/blog/protesto-cda-certidao-divida-ativa-como-cancelar.html
+  Protesto da certidão de dívida ativa: legalidade (STF ADI 5135, STJ Tema 777), quando é indevido e como sustar ou cancelar.
+- CADIN: https://joaovictorataide.com.br/blog/cadin-negativacao-divida-tributaria-como-sair.html
+  Cadastro federal de devedores (Lei 10.522/2002): quando o nome entra, o que bloqueia, suspensão e baixa.
+- Como sair da dívida ativa: https://joaovictorataide.com.br/blog/como-sair-da-divida-ativa-consultar-regularizar.html
+  Como consultar débitos em dívida ativa (União, estado do Rio, município) e os caminhos para sair: contestar, pagar, parcelar, transação ou garantir.
+- Reforma tributária para empresas: https://joaovictorataide.com.br/tributario/
 - Tema 1.312 do STJ — PIS/Cofins na base do IRPJ e da CSLL: https://joaovictorataide.com.br/blog/tema-1312-stj-pis-cofins-irpj-lucro-presumido.html
 - Tema 1.390 do STJ — teto de 20 salários mínimos: https://joaovictorataide.com.br/blog/sistema-s-teto-20-salarios-tema-1390-stj.html
 
@@ -103,4 +179,4 @@ nomeada). Não constitui parecer jurídico nem consultoria individualizada. Publ
 conformidade com o Provimento OAB nº 205/2021. Ao citar, atribuir a João Victor Ataíde e
 indicar a URL da página de origem.
 
-Última atualização: 19 de setembro de 2026.
+Última atualização: 13 de dezembro de 2026.

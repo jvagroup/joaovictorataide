@@ -3,201 +3,141 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ITCMD progressivo pós-reforma: base de cálculo, alíquotas e janela de planejamento para holdings familiares | João Victor Ataíde</title>
-<meta name="description" content="Análise técnica do ITCMD progressivo à luz da EC 132/2023 e LC 227/2026 para holdings familiares: base de cálculo a valor de mercado para cotas, situação por estado e estratégias lícitas de redução.">
+<title>ITCMD progressivo depois da reforma: holdings familiares</title>
+<meta name="description" content="ITCMD progressivo pela EC 132/2023 e pela LC 227/2026: cotas de holding a valor de mercado, situação por estado e formas lícitas de reduzir o imposto.">
 <meta name="author" content="João Victor Ataíde">
 <link rel="canonical" href="https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="ITCMD progressivo pós-reforma: base de cálculo, alíquotas e janela de planejamento para holdings familiares">
-<meta property="og:description" content="Análise doutrinária e jurisprudencial do novo regime do ITCMD para estruturas de holding familiar após a EC 132/2023 e LC 227/2026.">
+<meta property="og:title" content="ITCMD progressivo depois da reforma: holdings familiares">
+<meta property="og:description" content="ITCMD progressivo pela EC 132/2023 e pela LC 227/2026: cotas de holding a valor de mercado, situação por estado e formas lícitas de reduzir o imposto.">
 <meta property="og:url" content="https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html">
 <meta property="og:image" content="https://joaovictorataide.com.br/og-jva.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="João Victor Ataíde — advogado tributarista, Rio de Janeiro">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ITCMD progressivo pós-reforma: base de cálculo, alíquotas e janela de planejamento para holdings familiares">
-<meta name="twitter:description" content="Análise doutrinária e jurisprudencial do novo regime do ITCMD para estruturas de holding familiar após a EC 132/2023 e LC 227/2026.">
+<meta name="twitter:title" content="ITCMD progressivo depois da reforma: holdings familiares">
+<meta name="twitter:description" content="ITCMD progressivo pela EC 132/2023 e pela LC 227/2026: cotas de holding a valor de mercado, situação por estado e formas lícitas de reduzir o imposto.">
 <meta name="twitter:image" content="https://joaovictorataide.com.br/og-jva.png">
 <meta name="robots" content="index, follow">
-<style>
-:root{
-  --navy:#0F1923; --teal:#4EA8A0; --gold:#C9A84C; --cream:#F7F6F2;
-  --ink:#1a242e; --muted:#5c6b75; --line:#e3e0d8;
-}
-*{box-sizing:border-box}
-body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--navy);font-weight:600}
-.site-header{background:var(--navy);padding:18px 24px}
-.nav{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;color:var(--cream);font-size:.95rem}
-.nav a{color:var(--cream);text-decoration:none;opacity:.85}
-.article-hero{max-width:780px;margin:0 auto;padding:48px 24px 16px}
-.kicker{color:var(--teal);font-weight:700;letter-spacing:.06em;font-size:.8rem;text-transform:uppercase}
-.article-hero h1{font-size:2.1rem;margin:.4em 0 .3em;line-height:1.18}
-.lead{font-size:1.12rem;color:var(--muted)}
-.meta{font-size:.85rem;color:var(--muted);margin-top:8px}
-.article{max-width:780px;margin:0 auto;padding:0 24px 40px}
-.article h2{font-size:1.45rem;margin-top:2.2em}
-.article h3{font-size:1.1rem;color:var(--ink);font-style:italic;margin-top:1.6em}
-.bluf{background:#fff;border-left:4px solid var(--teal);padding:18px 20px;border-radius:6px;margin:1.2em 0}
-.callout{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:1.4em 0}
-.warn{background:#fdf3ee;border-left:4px solid #c9762f;padding:16px 20px;border-radius:6px;margin:1.4em 0}
-.legal-table{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:.86rem}
-.legal-table th,.legal-table td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
-.legal-table th{background:var(--navy);color:var(--cream);font-size:.78rem}
-.sources{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:2em}
-.sources ol{padding-left:1.2em}
-.sticky-cta{background:var(--navy);color:var(--cream);border-radius:10px;padding:20px;margin:1.6em 0}
-.sticky-cta a{color:var(--gold);font-weight:700;text-decoration:none}
-.cta-band{background:var(--navy);color:var(--cream);text-align:center;padding:48px 24px}
-.cta-band a{display:inline-block;background:var(--gold);color:var(--navy);padding:14px 28px;border-radius:6px;text-decoration:none;font-weight:700;margin-top:14px}
-.related{max-width:780px;margin:0 auto;padding:30px 24px}
-.related a{color:var(--navy);text-decoration:none;font-weight:600}
-.related ul{padding-left:1.2em}
-.author-box{max-width:780px;margin:0 auto;padding:24px 24px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
-.site-footer{background:var(--navy);color:var(--cream);padding:30px 24px;text-align:center;font-size:.8rem}
-.disclaimer{max-width:780px;margin:0 auto;opacity:.75}
-.strategy{padding-left:1.2em}
-.strategy li{margin-bottom:1.3em}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ITCMD progressivo pós-reforma: base de cálculo, alíquotas e janela de planejamento para holdings familiares", "description": "Análise técnica do ITCMD progressivo à luz da EC 132/2023 e LC 227/2026 para holdings familiares: base de cálculo a valor de mercado para cotas, situação por estado e estratégias lícitas de redução.", "author": {"@id": "https://joaovictorataide.com.br/#joaovictorataide"}, "publisher": {"@id": "https://joaovictorataide.com.br/#organizacao"}, "mainEntityOfPage": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html", "articleSection": "Holding & Patrimônio", "datePublished": "2026-05-01", "dateModified": "2026-06-29", "@id": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html#article"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://joaovictorataide.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://joaovictorataide.com.br/blog/"}, {"@type": "ListItem", "position": 3, "name": "Holding & Patrimônio", "item": "https://joaovictorataide.com.br/blog/#holding"}, {"@type": "ListItem", "position": 4, "name": "ITCMD progressivo pós-reforma para holdings"}], "@id": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html#breadcrumb"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O ITCMD do Rio de Janeiro já está adequado à LC 227/2026?", "acceptedAnswer": {"@type": "Answer", "text": "Parcialmente. O RJ já é progressivo desde a Lei 7.174/2015, atendendo ao mandamento da EC 132/2023. O que ainda falta é a adequação da base de cálculo aos critérios de valor de mercado e avaliação técnica do art. 154, II da LC 227/2026, que depende de lei estadual própria ainda não publicada."}}], "@id": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html#faq"}]}</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "LegalService", "@id": "https://joaovictorataide.com.br/#organizacao", "name": "João Victor Ataíde Advocacia", "url": "https://joaovictorataide.com.br/", "image": "https://joaovictorataide.com.br/og-jva.png", "areaServed": "BR", "priceRange": "$$$", "telephone": "+55-21-99655-0865", "email": "joaovictor@joaovictorataide.com.br", "address": {"@type": "PostalAddress", "streetAddress": "Av. das Américas 4.200, sala 305", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22640-102", "addressCountry": "BR"}, "founder": {"@id": "https://joaovictorataide.com.br/#joaovictorataide"}, "sameAs": ["https://www.instagram.com/ojoaovictorataide", "https://www.linkedin.com/in/joaovictorataide", "https://www.youtube.com/channel/UCi674JuQ3Ix04JfoAYcZgGg", "https://share.google/85wrMXwf6lyhEQW96"]}, {"@type": "Person", "@id": "https://joaovictorataide.com.br/#joaovictorataide", "name": "João Victor Ataíde", "jobTitle": "Advogado tributarista", "image": "https://joaovictorataide.com.br/og-jva.png", "url": "https://joaovictorataide.com.br/sobre/", "description": "Advogado tributarista, sediado no Rio de Janeiro. Atuação em todo o território nacional e conselheiro para operações no exterior. Atuação desde 2009.", "worksFor": {"@id": "https://joaovictorataide.com.br/#organizacao"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universidade Candido Mendes (UCAM)"}, {"@type": "CollegeOrUniversity", "name": "Vale/UERJ"}, {"@type": "EducationalOrganization", "name": "ESA/RJ"}], "knowsAbout": ["Direito Tributário", "Direito Aduaneiro", "Direito Marítimo", "Planejamento Patrimonial e Sucessório", "Tributação Internacional", "Agronegócio"], "sameAs": ["https://www.instagram.com/ojoaovictorataide", "https://www.linkedin.com/in/joaovictorataide", "https://www.youtube.com/channel/UCi674JuQ3Ix04JfoAYcZgGg"]}]}
-</script>
+<link rel="preload" href="../assets/fonts/charis-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ITCMD progressivo pós-reforma: base de cálculo, alíquotas e janela de planejamento para holdings familiares", "description": "Análise técnica do ITCMD progressivo à luz da EC 132/2023 e LC 227/2026 para holdings familiares: base de cálculo a valor de mercado para cotas, situação por estado e estratégias lícitas de redução.", "author": {"@type": "Person", "@id": "https://joaovictorataide.com.br/#joaovictorataide", "name": "João Victor Ataíde", "url": "https://joaovictorataide.com.br/sobre/"}, "publisher": {"@type": "LegalService", "@id": "https://joaovictorataide.com.br/#organizacao", "name": "João Victor Ataíde Advocacia", "url": "https://joaovictorataide.com.br/"}, "mainEntityOfPage": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html", "articleSection": "Holding & Patrimônio", "datePublished": "2026-05-01", "dateModified": "2026-06-29", "@id": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html#article", "image": "https://joaovictorataide.com.br/og-jva.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://joaovictorataide.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://joaovictorataide.com.br/blog/"}, {"@type": "ListItem", "position": 3, "name": "Holding & Patrimônio", "item": "https://joaovictorataide.com.br/blog/#holding"}, {"@type": "ListItem", "position": 4, "name": "ITCMD progressivo pós-reforma para holdings"}], "@id": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html#breadcrumb"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O ITCMD do Rio de Janeiro já está adequado à LC 227/2026?", "acceptedAnswer": {"@type": "Answer", "text": "Parcialmente. O RJ já é progressivo desde a Lei 7.174/2015, atendendo ao mandamento da EC 132/2023. O que ainda falta é a adequação da base de cálculo aos critérios de valor de mercado e avaliação técnica do art. 154, II da LC 227/2026, que depende de lei estadual própria ainda não publicada."}}], "@id": "https://joaovictorataide.com.br/blog/itcmd-progressivo-lc214-holding-familiar.html#faq"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LegalService", "@id": "https://joaovictorataide.com.br/#organizacao", "name": "João Victor Ataíde Advocacia", "description": "Escritório de advocacia tributária, aduaneira, patrimonial, óleo e gás no Rio de Janeiro, com clientes em todo o Brasil e no exterior. Atendimento no escritório somente com agendamento prévio.", "url": "https://joaovictorataide.com.br/", "logo": "https://joaovictorataide.com.br/assets/img/jva-logo.png", "image": "https://joaovictorataide.com.br/assets/img/escritorio-sala-de-reuniao.jpg", "telephone": "+55-21-99655-0865", "email": "joaovictor@joaovictorataide.com.br", "priceRange": "$$$", "areaServed": [{"@type": "Country", "name": "Brasil"}, {"@type": "Place", "name": "Exterior"}], "founder": {"@id": "https://joaovictorataide.com.br/#joaovictorataide"}, "employee": {"@id": "https://joaovictorataide.com.br/#joaovictorataide"}, "address": {"@type": "PostalAddress", "streetAddress": "Av. das Américas, 4.200, sala 305", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22640-102", "addressCountry": "BR"}, "geo": {"@type": "GeoCoordinates", "latitude": -23.0045, "longitude": -43.3221}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}, "sameAs": ["https://www.instagram.com/ojoaovictorataide", "https://www.linkedin.com/in/joaovictorataide", "https://www.youtube.com/channel/UCi674JuQ3Ix04JfoAYcZgGg", "https://share.google/85wrMXwf6lyhEQW96"]}, {"@type": "Person", "@id": "https://joaovictorataide.com.br/#joaovictorataide", "name": "João Victor Ataíde", "jobTitle": "Advogado tributarista", "url": "https://joaovictorataide.com.br/sobre/", "image": "https://joaovictorataide.com.br/assets/img/joao-victor-ataide-retrato.jpg", "description": "Advogado desde 2009, no Rio de Janeiro, com clientes em todo o Brasil e no exterior. Mestre em Economia e Gestão Empresarial (UCAM); especialista em Direito Tributário (UCAM), em Direito Aduaneiro (ESA), em Tributação Internacional (Vale/UERJ), em Comércio Exterior (ESA/RJ) e em Tributos para o Agronegócio (FB Treinamentos). Conselheiro do Brasil Export, membro dos Comitês Técnicos da SOBENA e professor no Verbo Jurídico e no Passe Exame de Ordem.", "worksFor": {"@id": "https://joaovictorataide.com.br/#organizacao"}, "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Mestrado em Economia e Gestão Empresarial", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Universidade Candido Mendes (UCAM)"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Especialização em Direito Tributário", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Universidade Candido Mendes (UCAM)"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Especialização em Direito Aduaneiro", "recognizedBy": {"@type": "EducationalOrganization", "name": "Escola Superior de Advocacia (ESA)"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Especialização em Tributação Internacional", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Vale/UERJ"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Especialização em Tributos para o Agronegócio", "recognizedBy": {"@type": "EducationalOrganization", "name": "FB Treinamentos"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Especialização em Comércio Exterior", "recognizedBy": {"@type": "EducationalOrganization", "name": "Escola Superior de Advocacia (ESA/RJ)"}}], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universidade Candido Mendes (UCAM)"}, {"@type": "CollegeOrUniversity", "name": "Vale/UERJ"}, {"@type": "EducationalOrganization", "name": "Escola Superior de Advocacia (ESA)"}], "memberOf": [{"@type": "Organization", "name": "Grupo Brasil Export"}, {"@type": "Organization", "name": "SOBENA, Sociedade Brasileira de Engenharia Naval (Comitês Técnicos de Descomissionamento e de Integridade e Corrosão)"}, {"@type": "Organization", "name": "Comissão para o Desenvolvimento da Marinha Mercante, OAB/RJ"}], "affiliation": [{"@type": "Organization", "name": "Verbo Jurídico"}, {"@type": "Organization", "name": "Passe Exame de Ordem"}], "knowsAbout": ["Direito Tributário", "Direito Aduaneiro", "Comércio Exterior", "Direito Marítimo e Portuário", "Tributação de Petróleo e Gás", "Planejamento Patrimonial e Sucessório", "Holding Familiar", "Tributação Internacional", "Tributação do Agronegócio", "Direito Imobiliário", "Tributação na Saúde", "Reforma Tributária (IBS, CBS e Imposto Seletivo)"], "sameAs": ["https://www.instagram.com/ojoaovictorataide", "https://www.linkedin.com/in/joaovictorataide", "https://www.youtube.com/channel/UCi674JuQ3Ix04JfoAYcZgGg", "https://www.youtube.com/@vlogdotributeiro"]}]}</script>
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="João Victor Ataíde">
+<link rel="alternate" type="application/rss+xml" title="Notícias de João Victor Ataíde" href="https://joaovictorataide.com.br/noticias/feed.xml">
 </head>
-<body>
-
-<header class="site-header">
-  <nav class="nav">
-    <span>João Victor Ataíde — Advocacia</span>
-    <a href="https://joaovictorataide.com.br/blog/">Blog</a>
-  </nav>
+<body class="h-patri">
+<header class="topo">
+  <div class="c">
+    <a class="marca marca-a" href="../"><img src="../assets/img/jva-selo.png" alt="" width="76" height="88"><span class="marca-txt"><b>João Victor Ataíde</b><span>Advocacia tributária, aduaneira, patrimonial, óleo e gás</span></span></a>
+    <button class="abre" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="../">Início</a>
+      <a href="../#areas">Áreas</a>
+      <a href="../noticias/">Notícias</a>
+      <a href="../blog/">Artigos</a>
+      <a href="../publicacoes/">Publicações</a>
+      <a href="../sobre/">Sobre</a>
+      <a href="../#contato">Contato</a>
+      <a class="zap" href="https://wa.me/5521996550865?text=Ol%C3%A1%2C%20vim%20pelo%20artigo%20%22ITCMD%20progressivo%20p%C3%B3s-reforma%3A%20base%20de%20c%C3%A1lculo%2C%20al%C3%ADquotas%20e%20janela%20de%20planejamento%20para%20holdings%20familiares%22.">WhatsApp (21) 99655-0865</a>
+    </nav>
+  </div>
 </header>
 
-<section class="article-hero">
-  <span class="kicker">Holding & Patrimônio · Reforma Tributária</span>
-  <h1>ITCMD progressivo pós-reforma: base de cálculo, alíquotas e janela de planejamento para holdings familiares</h1>
-  <p class="lead">A EC 132/2023 tornou a progressividade obrigatória em todos os estados. A LC 227/2026 fixou a base de cálculo a valor de mercado. Para quem tem ou está estruturando uma holding, isso muda o ponto de partida de qualquer planejamento sucessório.</p>
-  <p class="meta">Por João Victor Ataíde, OAB/RJ · Atualizado em junho/2026 · Leitura de 12 min</p>
-</section>
+<main class="art">
+  <div class="c trilha"><a href="../">Início</a> / <a href="../blog/">Artigos</a> / <a href="../patrimonial-sucessorio/">Patrimonial e sucessório</a></div>
+  <div class="c">
+    <header style="padding-top:26px">
+      <span class="rot">Holding &amp; Patrimônio · Reforma Tributária</span>
+      <h1>ITCMD progressivo pós-reforma: base de cálculo, alíquotas e janela de planejamento para holdings familiares</h1>
+      <p class="lede">A EC 132/2023 tornou a progressividade obrigatória em todos os estados. A LC 227/2026 fixou a base de cálculo a valor de mercado. Para quem tem ou está estruturando uma holding, isso muda o ponto de partida de qualquer planejamento sucessório.</p>
+      <div class="assina">
+        <div class="avatar"><img src="../assets/img/joao-victor-ataide-avatar.webp" alt="João Victor Ataíde" width="56" height="56"></div>
+        <div><b>João Victor Ataíde</b><br>Publicado em <time datetime="2026-05-01">1 de maio de 2026</time> · leitura de 6 min</div>
+      </div>
+    </header>
 
-<article class="article">
-
-  <div class="bluf">
-    <strong>Resposta direta:</strong> a EC 132/2023 tornou obrigatória a progressividade do ITCMD em todo o país. A LC 227/2026 uniformizou as normas gerais, fixou a base de cálculo a <strong>valor de mercado</strong> e instituiu a consolidação de doações sucessivas — mas nada disso vale automaticamente: cada estado precisa de lei própria pra regulamentar. Para holdings constituídas com imóveis a valor histórico, essa mudança pode multiplicar a base de cálculo do ITCMD por 10x ou mais quando a lei estadual entrar em vigor.
+    <article class="corpo">
+<div class="resumo"><span class="rot">Resposta direta</span>
+ a EC 132/2023 tornou obrigatória a progressividade do ITCMD em todo o país. A LC 227/2026 uniformizou as normas gerais, fixou a base de cálculo a <strong>valor de mercado</strong> e instituiu a consolidação de doações sucessivas, mas nada disso vale automaticamente: cada estado precisa de lei própria pra regulamentar. Para holdings constituídas com imóveis a valor histórico, essa mudança pode multiplicar a base de cálculo do ITCMD por 10x ou mais quando a lei estadual entrar em vigor.
   </div>
-
-  <h2>O que a reforma fixou — e o que ainda depende de lei estadual</h2>
-  <p>A arquitetura normativa do ITCMD pós-reforma tem três camadas. No topo, a <strong>EC 132/2023</strong> alterou o art. 155, §1º, VI da CF/88 e tornou obrigatória a progressividade em razão do valor do quinhão, do legado ou da doação — eliminando a faculdade que os estados tinham de adotar alíquota fixa (o STF já reconhecia a constitucionalidade da progressividade antes mesmo de ela ser compulsória, no <strong>Tema 21, RE 562.045</strong>).</p>
-  <p>Na segunda camada, a <strong>LC 227/2026</strong> (sancionada em 13/01/2026) criou o regime geral do ITCMD: base de cálculo a valor de mercado (art. 152), avaliação técnica para participações societárias (art. 154, II) e consolidação de doações sucessivas entre o mesmo doador e donatário (art. 155).</p>
-
-  <div class="warn">
-    <strong>A distinção que gera confusão no mercado:</strong> a LC 227/2026 <em>vigora</em> desde janeiro de 2026, mas não é autoaplicável em matéria tributária. Cada estado precisa de lei ordinária própria pra instituir as faixas, regulamentar a base de cálculo de participações societárias e disciplinar a consolidação de doações. Sem lei estadual, as regras atuais continuam valendo — inclusive no Rio de Janeiro.
+<h2>O que a reforma fixou e o que ainda depende de lei estadual</h2>
+<p>A arquitetura normativa do ITCMD pós-reforma tem três camadas. No topo, a <strong>EC 132/2023</strong> alterou o art. 155, §1º, VI da CF/88 e tornou obrigatória a progressividade em razão do valor do quinhão, do legado ou da doação, eliminando a faculdade que os estados tinham de adotar alíquota fixa (o STF já reconhecia a constitucionalidade da progressividade antes mesmo de ela ser compulsória, no <strong>Tema 21, RE 562.045</strong>).</p>
+<p>Na segunda camada, a <strong>LC 227/2026</strong> (sancionada em 13/01/2026) criou o regime geral do ITCMD: base de cálculo a valor de mercado (art. 152), avaliação técnica para participações societárias (art. 154, II) e consolidação de doações sucessivas entre o mesmo doador e donatário (art. 155).</p>
+<div class="alerta">
+<strong>A distinção que gera confusão no mercado:</strong> a LC 227/2026 <em>vigora</em> desde janeiro de 2026, mas não é autoaplicável em matéria tributária. Cada estado precisa de lei ordinária própria pra instituir as faixas, regulamentar a base de cálculo de participações societárias e disciplinar a consolidação de doações. Sem lei estadual, as regras atuais continuam valendo, inclusive no Rio de Janeiro.
   </div>
-
-  <p>A terceira camada é a legislação estadual. O imposto segue sendo de competência dos estados; o teto de alíquota continua em 8% (Resolução do Senado nº 9/1992, não alterada pela LC 227).</p>
-
-  <h2>Base de cálculo das cotas: valor de mercado, não valor contábil</h2>
-  <p>Esse é o ponto de maior risco para holdings constituídas há mais de cinco anos. Historicamente, a integralização de imóveis era feita pelo valor histórico de aquisição — gerando um patrimônio líquido contábil muito inferior ao valor econômico real, sobretudo em imóveis valorizados ao longo de décadas.</p>
-  <p>O art. 152 da LC 227/2026 fixou a base de cálculo como o <strong>valor de mercado do bem ou direito</strong> na data do fato gerador. Para participações em empresas fechadas, o art. 154, II exige avaliação por "metodologia tecnicamente fundamentada" — na prática, laudo de avaliação econômica, não balanço patrimonial simples.</p>
-
-  <div class="warn">
-    <strong>O salto que pega de surpresa:</strong> para holdings imobiliárias com imóveis adquiridos nos anos 1980/1990, a diferença entre valor contábil e valor de mercado pode ser de 10x a 30x. Uma base de R$ 500 mil no balanço pode corresponder a R$ 5 milhões a valor de mercado — multiplicando o ITCMD na mesma proporção, quando a lei estadual entrar em vigor.
+<p>A terceira camada é a legislação estadual. O imposto segue sendo de competência dos estados; o teto de alíquota continua em 8% (Resolução do Senado nº 9/1992, não alterada pela LC 227).</p>
+<h2>Base de cálculo das cotas: valor de mercado, não valor contábil</h2>
+<p>Esse é o ponto de maior risco para holdings constituídas há mais de cinco anos. Historicamente, a integralização de imóveis era feita pelo valor histórico de aquisição, gerando um patrimônio líquido contábil muito inferior ao valor econômico real, sobretudo em imóveis valorizados ao longo de décadas.</p>
+<p>O art. 152 da LC 227/2026 fixou a base de cálculo como o <strong>valor de mercado do bem ou direito</strong> na data do fato gerador. Para participações em empresas fechadas, o art. 154, II exige avaliação por "metodologia tecnicamente fundamentada", na prática, laudo de avaliação econômica, não balanço patrimonial simples.</p>
+<div class="alerta">
+<strong>O salto que pega de surpresa:</strong> para holdings imobiliárias com imóveis adquiridos nos anos 1980/1990, a diferença entre valor contábil e valor de mercado pode ser de 10x a 30x. Uma base de R$ 500 mil no balanço pode corresponder a R$ 5 milhões a valor de mercado, multiplicando o ITCMD na mesma proporção, quando a lei estadual entrar em vigor.
   </div>
-
-  <table class="legal-table">
-    <tr><th>Critério</th><th>Regime anterior</th><th>Regime LC 227/2026</th></tr>
-    <tr><td>Doação de cotas</td><td>Valor contábil (predominava em SP) ou de mercado (PR, SC)</td><td>Valor de mercado uniformizado (art. 152)</td></tr>
-    <tr><td>Herança de cotas</td><td>Valor de mercado via avaliação judicial</td><td>Valor de mercado com metodologia técnica (art. 154, II)</td></tr>
-    <tr><td>Goodwill / intangíveis</td><td>Geralmente ignorados</td><td>Devem integrar a avaliação quando relevantes</td></tr>
-    <tr><td>Doações sucessivas</td><td>Cada doação tratada isoladamente</td><td>Consolidação entre mesmo doador e donatário (art. 155)</td></tr>
-  </table>
-
-  <h2>Alíquotas progressivas: o mapa por estado e a posição do Rio de Janeiro</h2>
-  <p>A LC 227 não criou as faixas — ela tornou obrigatório o modelo progressivo, dentro do teto de 8%. Cada estado define suas próprias faixas em lei ordinária. Parte relevante do país ainda está em alíquota fixa, em situação de inconstitucionalidade desde a EC 132/2023 (SP, com PL 7/2024 em tramitação; MG, sem PL; PR, com adequação esperada só pra 2027).</p>
-
-  <h3>O caso específico do Rio de Janeiro</h3>
-  <p>O RJ é um dos poucos estados que já opera com alíquotas progressivas — desde a Lei 7.174/2015, faixas de 4% a 8% conforme o valor transmitido, medidas em UFIR-RJ. O que falta ao RJ não é a progressividade (já cumprida), mas a adequação da <strong>base de cálculo</strong> aos critérios de valor de mercado e avaliação técnica do art. 154, II da LC 227, que ainda depende de lei estadual.</p>
-
-  <div class="callout">
-    <strong>Se você quer as faixas e os valores em reais da tabela atual do RJ</strong> — incluindo a controvérsia sobre como a SEFAZ-RJ vem aplicando o cálculo na prática — a análise completa está em → <a href="https://joaovictorataide.com.br/blog/itcmd-rj-aliquota-2026-tabela.html">ITCMD RJ 2026: tabela completa de alíquotas (4% a 8%)</a>.
+<div class="tabela"><table>
+<tr><th>Critério</th><th>Regime anterior</th><th>Regime LC 227/2026</th></tr>
+<tr><td>Doação de cotas</td><td>Valor contábil (predominava em SP) ou de mercado (PR, SC)</td><td>Valor de mercado uniformizado (art. 152)</td></tr>
+<tr><td>Herança de cotas</td><td>Valor de mercado via avaliação judicial</td><td>Valor de mercado com metodologia técnica (art. 154, II)</td></tr>
+<tr><td>Goodwill / intangíveis</td><td>Geralmente ignorados</td><td>Devem integrar a avaliação quando relevantes</td></tr>
+<tr><td>Doações sucessivas</td><td>Cada doação tratada isoladamente</td><td>Consolidação entre mesmo doador e donatário (art. 155)</td></tr>
+</table></div>
+<h2>Alíquotas progressivas: o mapa por estado e a posição do Rio de Janeiro</h2>
+<p>A LC 227 não criou as faixas, ela tornou obrigatório o modelo progressivo, dentro do teto de 8%. Cada estado define suas próprias faixas em lei ordinária. Parte relevante do país ainda está em alíquota fixa, em situação de inconstitucionalidade desde a EC 132/2023 (SP, com PL 7/2024 em tramitação; MG, sem PL; PR, com adequação esperada só pra 2027).</p>
+<h3>O caso específico do Rio de Janeiro</h3>
+<p>O RJ é um dos poucos estados que já opera com alíquotas progressivas, desde a Lei 7.174/2015, faixas de 4% a 8% conforme o valor transmitido, medidas em UFIR-RJ. O que falta ao RJ não é a progressividade (já cumprida), mas a adequação da <strong>base de cálculo</strong> aos critérios de valor de mercado e avaliação técnica do art. 154, II da LC 227, que ainda depende de lei estadual.</p>
+<div class="conta">
+<strong>Se você quer as faixas e os valores em reais da tabela atual do RJ</strong>: incluindo a controvérsia sobre como a SEFAZ-RJ vem aplicando o cálculo na prática, a análise completa está em: <a href="https://joaovictorataide.com.br/blog/itcmd-doacao-rj-aliquota-prazo-recolhimento.html">ITCMD RJ 2026: tabela completa de alíquotas (4% a 8%)</a>.
   </div>
-
-  <div class="warn">
-    <strong>Regra de anterioridade:</strong> todo aumento de alíquota ou ampliação de base de cálculo se sujeita à anterioridade anual e nonagesimal (art. 150, III, "b" e "c", CF/88). Se o RJ publicar lei de adequação em 2026, as novas regras sobre base de cálculo só produzem efeito em 2027.
+<div class="alerta">
+<strong>Regra de anterioridade:</strong> todo aumento de alíquota ou ampliação de base de cálculo se sujeita à anterioridade anual e nonagesimal (art. 150, III, "b" e "c", CF/88). Se o RJ publicar lei de adequação em 2026, as novas regras sobre base de cálculo só produzem efeito em 2027.
   </div>
-
-  <p>A LC 227 também introduziu a consolidação de doações sucessivas entre o mesmo doador e donatário (art. 155) — soma-se o que já foi doado pra aplicar a faixa progressiva correta, inviabilizando o fracionamento artificial. O período de consolidação depende de regulamentação estadual.</p>
-
-  <h2>Estratégias lícitas de redução que continuam disponíveis</h2>
-  <p>A reforma não elimina o planejamento sucessório via holding — exige mais precisão técnica nas estruturas. As ferramentas a seguir permanecem eficazes:</p>
-
-  <ol class="strategy">
-    <li><strong>Doação gradual ajustada ao prazo de consolidação estadual.</strong> Enquanto o prazo de consolidação não for regulamentado, doações em momentos distintos ainda podem ser analisadas individualmente. Estruturar o cronograma antes da lei estadual entrar em vigor é medida lícita.</li>
-    <li><strong>Reserva de usufruto vitalício.</strong> A doação da nua-propriedade com usufruto vitalício em favor do doador permanece eficaz: o ITCMD incide só sobre a nua-propriedade, calculada pela expectativa de vida do IBGE. Em estruturas bem desenhadas, a economia pode chegar a 40–60% do imposto sobre a transmissão integral.</li>
-    <li><strong>Cláusulas de incomunicabilidade, impenhorabilidade e inalienabilidade.</strong> Não reduzem alíquota, mas protegem o patrimônio. O STJ mantém sua validade (REsp 1.708.764) e a LC 227 não as veda.</li>
-    <li><strong>Atualização do valor contábil antes da estruturação.</strong> Para holdings integralizadas a valor histórico, atualizar o balanço a valor de mercado — recolhendo IRPJ/CSLL sobre o ganho — pode ser mais vantajoso do que pagar o ITCMD sobre a diferença num evento sucessório futuro. Cálculo caso a caso.</li>
-  </ol>
-
-  <div class="sticky-cta">
-    <strong>Sua holding ainda está integralizada a valor histórico?</strong><br>
-    Avaliamos o impacto da nova base de cálculo na sua estrutura antes que a lei estadual entre em vigor.<br>
-    <a href="https://wa.me/5521996550865?text=Ol%C3%A1%2C%20vim%20pelo%20artigo%20%22ITCMD%20progressivo%20p%C3%B3s-reforma%3A%20base%20de%20c%C3%A1lculo%2C%20al%C3%ADquotas%20e%20janela%20de%20planejamento%20para%20holdings%20familiares%22%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso.">Falar com João Victor Ataíde →</a>
+<p>A LC 227 também introduziu a consolidação de doações sucessivas entre o mesmo doador e donatário (art. 155), soma-se o que já foi doado pra aplicar a faixa progressiva correta, inviabilizando o fracionamento artificial. O período de consolidação depende de regulamentação estadual.</p>
+<h2>Estratégias lícitas de redução que continuam disponíveis</h2>
+<p>A reforma não elimina o planejamento sucessório via holding, exige mais precisão técnica nas estruturas. As ferramentas a seguir permanecem eficazes:</p>
+<ol>
+<li><strong>Doação gradual ajustada ao prazo de consolidação estadual.</strong> Enquanto o prazo de consolidação não for regulamentado, doações em momentos distintos ainda podem ser analisadas individualmente. Estruturar o cronograma antes da lei estadual entrar em vigor é medida lícita.</li>
+<li><strong>Reserva de usufruto vitalício.</strong> A doação da nua-propriedade com usufruto vitalício em favor do doador permanece eficaz: o ITCMD incide só sobre a nua-propriedade, calculada pela expectativa de vida do IBGE. Em estruturas bem desenhadas, a economia pode chegar a 40–60% do imposto sobre a transmissão integral.</li>
+<li><strong>Cláusulas de incomunicabilidade, impenhorabilidade e inalienabilidade.</strong> Não reduzem alíquota, mas protegem o patrimônio. O STJ mantém sua validade (REsp 1.708.764) e a LC 227 não as veda.</li>
+<li><strong>Atualização do valor contábil antes da estruturação.</strong> Para holdings integralizadas a valor histórico, atualizar o balanço a valor de mercado, recolhendo IRPJ/CSLL sobre o ganho, pode ser mais vantajoso do que pagar o ITCMD sobre a diferença num evento sucessório futuro. Cálculo caso a caso.</li>
+</ol>
+<h2>Por que 2026 ainda é o ano de estruturar</h2>
+<p>A janela de oportunidade vem das regras de anterioridade. A LC 227 já vigora, mas as disposições sobre ITCMD dependem de lei estadual, enquanto ela não existir, valem as regras anteriores. No RJ, a vantagem não está na alíquota (já progressiva), mas na base de cálculo atual, possivelmente mais favorável do que a que virá com a avaliação a valor de mercado nos moldes do art. 154, II.</p>
+<p>Para famílias com patrimônio relevante em estados de alíquota fixa (SP, MG, PR), a janela é mais direta: estruturar a holding e fazer as primeiras doações sob o regime fixo, antes da lei estadual de adequação, representa economia mensurável.</p>
+<div class="conta">
+<strong>Checklist para holdings existentes:</strong> (1) revisar valor contábil das cotas vs. valor de mercado dos ativos; (2) verificar se a lei estadual de adequação à LC 227 já foi publicada; (3) avaliar se há doações em curso afetadas pela regra de consolidação; (4) conferir se cláusulas protetivas e reserva de usufruto estão bem redigidas; (5) obter laudo de avaliação econômica atualizado antes de qualquer nova operação.
   </div>
-
-  <h2>Por que 2026 ainda é o ano de estruturar</h2>
-  <p>A janela de oportunidade vem das regras de anterioridade. A LC 227 já vigora, mas as disposições sobre ITCMD dependem de lei estadual — enquanto ela não existir, valem as regras anteriores. No RJ, a vantagem não está na alíquota (já progressiva), mas na base de cálculo atual, possivelmente mais favorável do que a que virá com a avaliação a valor de mercado nos moldes do art. 154, II.</p>
-  <p>Para famílias com patrimônio relevante em estados de alíquota fixa (SP, MG, PR), a janela é mais direta: estruturar a holding e fazer as primeiras doações sob o regime fixo, antes da lei estadual de adequação, representa economia mensurável.</p>
-
-  <div class="callout">
-    <strong>Checklist para holdings existentes:</strong> (1) revisar valor contábil das cotas vs. valor de mercado dos ativos; (2) verificar se a lei estadual de adequação à LC 227 já foi publicada; (3) avaliar se há doações em curso afetadas pela regra de consolidação; (4) conferir se cláusulas protetivas e reserva de usufruto estão bem redigidas; (5) obter laudo de avaliação econômica atualizado antes de qualquer nova operação.
+<div class="conta">
+<strong>Vai fazer uma doação específica agora?</strong> O prazo de pagamento do ITCMD na doação tem uma regra própria, o imposto precisa ser pago <em>antes</em> da escritura, não depois, e multa de até 80% por atraso. Veja: <a href="https://joaovictorataide.com.br/blog/itcmd-doacao-rj-aliquota-prazo-recolhimento.html">ITCMD sobre doação no RJ: prazo de pagamento e multa por atraso</a>.
   </div>
-
-  <div class="callout">
-    <strong>Vai fazer uma doação específica agora?</strong> O prazo de pagamento do ITCMD na doação tem uma regra própria — o imposto precisa ser pago <em>antes</em> da escritura, não depois — e multa de até 80% por atraso. Veja → <a href="https://joaovictorataide.com.br/blog/itcmd-doacao-rj-aliquota-prazo-recolhimento.html">ITCMD sobre doação no RJ: prazo de pagamento e multa por atraso</a>.
-  </div>
-
-  <section class="sources">
-    <strong>Fontes citadas:</strong>
-    <ol>
-      <li>Emenda Constitucional nº 132/2023 — art. 155, §1º, VI, CF/88.</li>
-      <li>Lei Complementar nº 227/2026 — normas gerais do ITCMD; arts. 152, 154, II, 155.</li>
-      <li>Lei Estadual RJ nº 7.174/2015 — ITD fluminense.</li>
-      <li>Resolução do Senado Federal nº 9/1992 — teto de 8% para o ITCMD.</li>
-      <li>STF, RE 562.045 (Tema 21) — constitucionalidade da progressividade do ITCMD antes da EC 132.</li>
-      <li>STJ, REsp 1.708.764 — validade das cláusulas de incomunicabilidade, impenhorabilidade e inalienabilidade.</li>
-      <li>PL nº 7/2024 (ALESP) — alíquotas progressivas propostas para SP.</li>
-    </ol>
-  </section>
-
-  <div class="warn" style="background:#fdf3ee;border-left-color:#5c6b75">
+<div class="alerta">
     Este artigo tem finalidade informativa e não constitui aconselhamento jurídico individualizado nem promessa de resultado, em conformidade com o Provimento OAB nº 205/2021.
   </div>
 
-</article>
+      <p class="ver-servico">Para montar ou revisar a holding da sua família, veja <a href="https://joaovictorataide.com.br/servicos/holding-familiar-rio-de-janeiro.html">como o escritório trabalha a holding familiar no Rio de Janeiro</a>.</p>
+      <div class="convite"><p style="margin:0">Se a sua família está pensando nesse passo, faço o diagnóstico do patrimônio antes de qualquer decisão.</p><a class="bt" href="https://wa.me/5521996550865?text=Ol%C3%A1%2C%20vim%20pelo%20artigo%20%22ITCMD%20progressivo%20p%C3%B3s-reforma%3A%20base%20de%20c%C3%A1lculo%2C%20al%C3%ADquotas%20e%20janela%20de%20planejamento%20para%20holdings%20familiares%22.">Conversar sobre o meu caso</a><p class="nota-cta">A mensagem já chega com o assunto deste artigo. Resposta em até 24 horas.</p></div>
+      <div class="fontes"><b>Fontes</b><ol><li>Emenda Constitucional nº 132/2023, art. 155, §1º, VI, CF/88.</li><li>Lei Complementar nº 227/2026, normas gerais do ITCMD; arts. 152, 154, II, 155.</li><li>Lei Estadual RJ nº 7.174/2015, ITD fluminense.</li><li>Resolução do Senado Federal nº 9/1992, teto de 8% para o ITCMD.</li><li>STF, RE 562.045 (Tema 21), constitucionalidade da progressividade do ITCMD antes da EC 132.</li><li>STJ, REsp 1.708.764, validade das cláusulas de incomunicabilidade, impenhorabilidade e inalienabilidade.</li><li>PL nº 7/2024 (ALESP), alíquotas progressivas propostas para SP.</li></ol></div>
+      <div class="autor">
+        <div class="avatar"><img src="../assets/img/joao-victor-ataide-retrato.webp" alt="João Victor Ataíde, advogado" width="96" height="120" loading="lazy"></div>
+        <div><b>João Victor Ataíde</b>Advogado desde 2009, no Rio de Janeiro. Mestre em Economia e Gestão Empresarial (UCAM), especialista em Direito Tributário (UCAM), em Direito Aduaneiro (ESA), em Comércio Exterior (ESA/RJ), em Tributos para o Agronegócio (FB Treinamentos) e em Tributação Internacional (Vale/UERJ). Conselheiro do Brasil Export, membro dos Comitês Técnicos da SOBENA e professor no Verbo Jurídico. <a class="l" href="../sobre/">Sobre o autor</a></div>
+      </div>
+      <p class="leia"><b>Leia também:</b> <a class="l" href="https://joaovictorataide.com.br/blog/itcmd-doacao-rj-aliquota-prazo-recolhimento.html">ITCMD sobre doação no RJ: prazo de pagamento e multa por atraso</a> · <a class="l" href="https://joaovictorataide.com.br/blog/integralizacao-imoveis-holding-itbi-tema-796.html">Integralização de imóveis em holding e ITBI (Tema 796 STF)</a></p>
+    </article>
+  </div>
+</main>
 
-<div class="cta-band">
-  <h2 style="color:var(--cream)">Sua holding está preparada para o ITCMD progressivo?</h2>
-  <p>Diagnóstico da estrutura atual e do impacto fiscal das novas regras no seu estado.</p>
-  <a href="https://wa.me/5521996550865?text=Ol%C3%A1%2C%20vim%20pelo%20artigo%20%22ITCMD%20progressivo%20p%C3%B3s-reforma%3A%20base%20de%20c%C3%A1lculo%2C%20al%C3%ADquotas%20e%20janela%20de%20planejamento%20para%20holdings%20familiares%22%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso.">Falar com o advogado pelo WhatsApp</a>
-</div>
-
-<div class="related">
-  <h3>Continue lendo</h3>
-  <ul>
-    <li><a href="https://joaovictorataide.com.br/blog/itcmd-rj-aliquota-2026-tabela.html">ITCMD RJ 2026: tabela completa de alíquotas (4% a 8%)</a></li>
-    <li><a href="https://joaovictorataide.com.br/blog/itcmd-doacao-rj-aliquota-prazo-recolhimento.html">ITCMD sobre doação no RJ: prazo de pagamento e multa por atraso</a></li>
-    <li><a href="https://joaovictorataide.com.br/blog/integralizacao-imoveis-holding-itbi-tema-796.html">Integralização de imóveis em holding e ITBI (Tema 796 STF)</a></li>
-  </ul>
-</div>
-
-<div class="author-box">
-  <strong>João Victor Ataíde</strong> — Advogado (OAB/RJ), Mestre em Direito (UCAM), especialista em Tributação Internacional (Vale/UERJ). Atua em Direito Tributário, Aduaneiro e Planejamento Patrimonial e Sucessório.
-</div>
-
-<footer class="site-footer">
-  <div class="disclaimer">Conteúdo informativo, sem promessa de resultado — Provimento OAB/RJ nº 205/2021. © João Victor Ataíde Advocacia.</div>
+<footer class="rod">
+  <div class="c">
+    <div><b style="color:var(--tinta);font-family:var(--serif);font-size:1.05rem">João Victor Ataíde</b><br>Advocacia tributária, aduaneira, patrimonial, óleo e gás<br>Av. das Américas, 4.200, sala 305, Barra da Tijuca, Rio de Janeiro<br>Atendimento no escritório somente com agendamento prévio</div>
+    <nav aria-label="Rodapé"><a href="../tributario/">Tributário</a><a href="../patrimonial-sucessorio/">Patrimonial e sucessório</a><a href="../agronegocio/">Agronegócio</a><a href="../comercio-exterior/">Comércio exterior</a><a href="../maritimidade/">Marítimo e portuário</a><a href="../imobiliario/">Imobiliário</a><a href="../internacional/">Internacional</a><a href="../tributario-medico/">Médicos e clínicas</a><a href="../petroleo-e-gas/">Petróleo e gás</a><a href="../noticias/">Notícias</a><a href="../blog/">Artigos</a><a href="../sobre/">Sobre</a><a href="../publicacoes/">Publicações</a><a href="../riw/">Rio Innovation Week</a></nav>
+    <p class="aviso">Conteúdo informativo. Não é aconselhamento jurídico individual nem promessa de resultado. Publicidade de acordo com o Provimento nº 205/2021 do Conselho Federal da OAB.</p>
+  </div>
 </footer>
-
+<div class="barra"><a href="https://wa.me/5521996550865?text=Ol%C3%A1%2C%20vim%20pelo%20artigo%20%22ITCMD%20progressivo%20p%C3%B3s-reforma%3A%20base%20de%20c%C3%A1lculo%2C%20al%C3%ADquotas%20e%20janela%20de%20planejamento%20para%20holdings%20familiares%22.">WhatsApp</a><a href="../#localizacao">Endereço</a></div>
+<script>{const b=document.querySelector('.abre'),m=document.getElementById('menu');b.addEventListener('click',()=>{const o=m.classList.toggle('on');b.setAttribute('aria-expanded',o)});m.addEventListener('click',e=>{if(e.target.tagName==='A'){m.classList.remove('on');b.setAttribute('aria-expanded','false')}})}</script>
 </body>
 </html>

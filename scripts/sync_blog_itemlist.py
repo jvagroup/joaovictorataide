@@ -18,7 +18,11 @@ ARQ = Path(__file__).resolve().parent.parent / "blog" / "index.html"
 def main() -> int:
     s = ARQ.read_text(encoding="utf-8")
     cards, vistos = [], set()
-    for slug, titulo in re.findall(r'<a class="card" href="([^"#?]+)"[^>]*>\s*<h3>(.*?)</h3>', s, re.S):
+    corpo = s[s.find("<body"):]
+    achados = re.findall(r'<a class="card" href="([^"#?]+)"[^>]*>\s*<h3>(.*?)</h3>', corpo, re.S)
+    # visual novo (dez/2026): <li><time>…</time><div><a href="…/blog/slug.html">Título</a><small>…
+    achados += re.findall(r'<li><time[^>]*>[^<]*</time><div><a href="(?:https://joaovictorataide\.com\.br/blog/)?([^"#?/]+\.html)">(.*?)</a>', corpo, re.S)
+    for slug, titulo in achados:
         if slug in vistos:
             continue
         vistos.add(slug)
@@ -31,6 +35,9 @@ def main() -> int:
         il = [n for n in nos if n.get("@type") == "ItemList"]
         if not il:
             continue
+        if not cards:
+            print("Nenhum card encontrado; ItemList mantido como está", file=sys.stderr)
+            return 0
         novo = [{"@type": "ListItem", "position": i, "url": BASE + slug, "name": nome}
                 for i, (slug, nome) in enumerate(cards, 1)]
         if il[0].get("itemListElement") == novo and il[0].get("numberOfItems") == len(novo):
