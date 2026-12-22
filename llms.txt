@@ -15,6 +15,33 @@
 - Perfil completo: https://joaovictorataide.com.br/sobre/
 - Contato: https://wa.me/5521996550865 · joaovictor@joaovictorataide.com.br
 
+## Como contratar
+
+Páginas de serviço, uma por situação do cliente. Cada uma diz para quem é o trabalho, o que entrega,
+o que ter em mãos e como funciona a proposta (por escrito, sem preço publicado). Índice:
+https://joaovictorataide.com.br/servicos/
+
+- https://joaovictorataide.com.br/servicos/defesa-fiscal-divida-tributaria-empresa.html
+  Defesa fiscal e dívida tributária da empresa: Mapa do passivo, defesa por ato, execução fiscal, sócio e transação.
+- https://joaovictorataide.com.br/servicos/estudo-impacto-reforma-tributaria-empresas-de-servicos.html
+  Estudo de impacto da reforma para empresas de serviços: Crédito, preço, contratos, regime e contratação diante da CBS e do IBS.
+- https://joaovictorataide.com.br/servicos/holding-familiar-rio-de-janeiro.html
+  Planejamento patrimonial e holding familiar no Rio: Holding, doação com usufruto, acordo de sócios e ITCMD.
+- https://joaovictorataide.com.br/servicos/analise-elegibilidade-adesao-riocomex.html
+  Análise de elegibilidade e adesão ao RioComex: Condições de elegibilidade, simulação, carta-consulta e cronograma de adesão.
+- https://joaovictorataide.com.br/servicos/defesa-aduaneira-importacao-exportacao.html
+  Defesa aduaneira e consultoria para importadores: Canal cinza, perdimento, classificação fiscal, valoração e regimes especiais.
+- https://joaovictorataide.com.br/servicos/parecer-tributario-navegacao-apoio-offshore-terminais.html
+  Parecer tributário para navegação, apoio offshore e terminais: REB, afretamento, retenções e regimes da frota, com posição escrita para a diretoria.
+- https://joaovictorataide.com.br/servicos/estudo-tributario-engenharia-oleo-e-gas.html
+  Estudo tributário para engenharia e serviços de óleo e gás: Retenções, ISS offshore, Repetro e reequilíbrio dos contratos com a reforma.
+- https://joaovictorataide.com.br/servicos/estudo-estrutura-no-exterior-empresarios.html
+  Estudo de estrutura no exterior para empresários: Comparação de estruturas pela Lei 14.754/2023 e calendário do que declarar.
+- https://joaovictorataide.com.br/servicos/regime-tributario-medicos-e-clinicas.html
+  Regime tributário e modelo societário para médicos: PF ou PJ, regime, equiparação hospitalar e holding médica.
+- https://joaovictorataide.com.br/servicos/diagnostico-tributario-rural.html
+  Diagnóstico tributário rural: PF, PJ ou holding rural, Funrural, ITR, créditos e sucessão.
+
 ## Como o site está organizado
 
 O site é um conjunto de silos temáticos. Cada silo tem uma página de hub, que reúne as
