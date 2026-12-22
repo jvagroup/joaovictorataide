@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" width="640" height="600" role="img" aria-labelledby="itcmd-rj-2026-faixas-aliquotas-t itcmd-rj-2026-faixas-aliquotas-d">
+<title id="itcmd-rj-2026-faixas-aliquotas-t">ITCMD no Rio em 2026: as faixas de 4% a 8% e o peso do método de cálculo</title>
+<desc id="itcmd-rj-2026-faixas-aliquotas-d">Gráfico em degraus da alíquota do ITCMD do Rio de Janeiro em 2026 conforme o valor transmitido: 4% até 347.228 reais; 4,5% até 496.040; 5% até 992.080; 6% até 1.488.120; 7% até 1.984.160; 8% acima disso. Abaixo, para uma transmissão de 1 milhão de reais: 45.862,86 reais pelo cálculo faixa a faixa e 60 mil reais pela prática da Secretaria de Fazenda, que aplica 6% sobre o total. Diferença de cerca de 14.137 reais.</desc>
+<rect width="640" height="600" fill="#FFFFFF"/>
+<text x="32.0" y="40.0" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="600" fill="#6E747B" text-anchor="start">PATRIMONIAL · ITCMD</text>
+<text x="32.0" y="70.0" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="21" font-weight="600" fill="#17191C" text-anchor="start">ITCMD no Rio em 2026: as faixas de 4% a 8% e o peso do</text>
+<text x="32.0" y="96.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="21" font-weight="600" fill="#17191C" text-anchor="start">método de cálculo</text>
+<line x1="32.0" y1="114.2" x2="608.0" y2="114.2" stroke="#DCD9D3" stroke-width="1"/>
+<line x1="70.0" y1="299.5" x2="600.0" y2="299.5" stroke="#DCD9D3" stroke-width="1"/>
+<text x="60.0" y="303.5" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="end">4%</text>
+<line x1="70.0" y1="266.8" x2="600.0" y2="266.8" stroke="#DCD9D3" stroke-width="1"/>
+<text x="60.0" y="270.8" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="end">5%</text>
+<line x1="70.0" y1="234.1" x2="600.0" y2="234.1" stroke="#DCD9D3" stroke-width="1"/>
+<text x="60.0" y="238.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="end">6%</text>
+<line x1="70.0" y1="201.3" x2="600.0" y2="201.3" stroke="#DCD9D3" stroke-width="1"/>
+<text x="60.0" y="205.3" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="end">7%</text>
+<line x1="70.0" y1="168.6" x2="600.0" y2="168.6" stroke="#DCD9D3" stroke-width="1"/>
+<text x="60.0" y="172.6" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="end">8%</text>
+<rect x="70.0" y="299.5" width="76.7" height="32.7" rx="0" fill="#F4F3F0"/>
+<rect x="146.7" y="283.2" width="32.9" height="49.1" rx="0" fill="#F4F3F0"/>
+<rect x="179.5" y="266.8" width="109.5" height="65.5" rx="0" fill="#F4F3F0"/>
+<rect x="289.1" y="234.1" width="109.5" height="98.2" rx="0" fill="#F4F3F0"/>
+<rect x="398.6" y="201.3" width="109.5" height="130.9" rx="0" fill="#F4F3F0"/>
+<rect x="508.2" y="168.6" width="91.8" height="163.6" rx="0" fill="#F4F3F0"/>
+<path d="M70.0,299.5 L70.0,299.5 L146.7,299.5 L146.7,283.2 L179.5,283.2 L179.5,266.8 L289.1,266.8 L289.1,234.1 L398.6,234.1 L398.6,201.3 L508.2,201.3 L508.2,168.6 L600.0,168.6" fill="none" stroke="#1E3A5F" stroke-width="2.5"/>
+<text x="108.3" y="291.5" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="600" fill="#17191C" text-anchor="middle">4%</text>
+<text x="163.1" y="275.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="600" fill="#17191C" text-anchor="middle">4,5%</text>
+<text x="234.3" y="258.8" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="600" fill="#17191C" text-anchor="middle">5%</text>
+<text x="343.9" y="226.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="600" fill="#17191C" text-anchor="middle">6%</text>
+<text x="453.4" y="193.3" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="600" fill="#17191C" text-anchor="middle">7%</text>
+<text x="554.1" y="160.6" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="600" fill="#17191C" text-anchor="middle">8%</text>
+<text x="70.0" y="350.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11" font-weight="normal" fill="#6E747B" text-anchor="middle">R$ 0</text>
+<text x="180.4" y="350.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11" font-weight="normal" fill="#6E747B" text-anchor="middle">R$ 0,5 mi</text>
+<text x="290.8" y="350.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11" font-weight="normal" fill="#6E747B" text-anchor="middle">R$ 1 mi</text>
+<text x="401.2" y="350.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11" font-weight="normal" fill="#6E747B" text-anchor="middle">R$ 1,5 mi</text>
+<text x="511.7" y="350.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11" font-weight="normal" fill="#6E747B" text-anchor="middle">R$ 2 mi</text>
+<line x1="70.0" y1="332.2" x2="600.0" y2="332.2" stroke="#B9B5AE" stroke-width="1"/>
+<line x1="290.8" y1="162.1" x2="290.8" y2="332.2" stroke="#17191C" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="296.8" y="172.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="600" fill="#17191C" text-anchor="start">Exemplo: R$ 1 milhão</text>
+<text x="32.0" y="382.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="13.5" font-weight="600" fill="#17191C" text-anchor="start">Imposto sobre R$ 1.000.000</text>
+<text x="32.0" y="412.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="500" fill="#4B5159" text-anchor="start">Faixa a faixa</text>
+<rect x="32.0" y="420.2" width="356.2" height="24.0" rx="0" fill="#B9B5AE"/>
+<text x="396.2" y="437.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="start">R$ 45.862,86</text>
+<text x="32.0" y="470.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="500" fill="#4B5159" text-anchor="start">Prática da Secretaria de Fazenda (6% sobre tudo)</text>
+<rect x="32.0" y="478.2" width="466.0" height="24.0" rx="0" fill="#1E3A5F"/>
+<text x="506.0" y="495.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="start">R$ 60.000,00</text>
+<text x="32.0" y="518.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="start">Diferença: cerca de R$ 14.137 a mais pelo método aplicado na guia.</text>
+<line x1="32.0" y1="540.2" x2="608.0" y2="540.2" stroke="#DCD9D3" stroke-width="1"/>
+<text x="32.0" y="562.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="start">Fonte: Lei (RJ) 7.174/2015, art. 26, com a redação da Lei (RJ) 7.786/2017;</text>
+<text x="32.0" y="578.4" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="start">UFIR-RJ 2026 de R$ 4,9604. Valem para herança e doação.</text>
+<text x="608.0" y="562.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="500" fill="#4B5159" text-anchor="end">joaovictorataide.com.br</text>
+</svg>

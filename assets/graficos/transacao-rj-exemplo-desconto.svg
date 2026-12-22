@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-labelledby="transacao-rj-exemplo-desconto-t transacao-rj-exemplo-desconto-d">
+<title id="transacao-rj-exemplo-desconto-t">Transação no Rio: o desconto incide só sobre multa, juros e acréscimos</title>
+<desc id="transacao-rj-exemplo-desconto-d">Exemplo hipotético com duas barras. Antes: débito de ICMS de 3 milhões de reais, sendo 1,2 milhão de principal e 1,8 milhão de multa e juros. Depois: desconto máximo de 65% dos acréscimos, 1,17 milhão de reais, e saldo de 1,83 milhão, pagável em até 120 meses. O principal de 1,2 milhão não é reduzido.</desc>
+<rect width="640" height="520" fill="#FFFFFF"/>
+<text x="32.0" y="40.0" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="600" fill="#6E747B" text-anchor="start">TRIBUTÁRIO · RIO DE JANEIRO</text>
+<text x="32.0" y="70.0" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="21" font-weight="600" fill="#17191C" text-anchor="start">Transação no Rio: o desconto incide só sobre multa,</text>
+<text x="32.0" y="96.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="21" font-weight="600" fill="#17191C" text-anchor="start">juros e acréscimos</text>
+<line x1="32.0" y1="114.2" x2="608.0" y2="114.2" stroke="#DCD9D3" stroke-width="1"/>
+<text x="32.0" y="146.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="13.5" font-weight="600" fill="#17191C" text-anchor="start">Débito inscrito: R$ 3.000.000</text>
+<rect x="32.0" y="156.2" width="230.4" height="46.0" rx="0" fill="#7A1F1A"/>
+<text x="147.2" y="184.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Principal R$ 1,2 mi</text>
+<rect x="262.4" y="156.2" width="345.6" height="46.0" rx="0" fill="#B9B5AE"/>
+<text x="435.2" y="184.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="middle">Multa e juros R$ 1,8 mi</text>
+<text x="32.0" y="246.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="13.5" font-weight="600" fill="#17191C" text-anchor="start">Depois da transação (desconto máximo, regra geral)</text>
+<rect x="32.0" y="256.2" width="230.4" height="46.0" rx="0" fill="#7A1F1A"/>
+<text x="147.2" y="284.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Principal R$ 1,2 mi</text>
+<rect x="262.4" y="256.2" width="121.0" height="46.0" rx="0" fill="#B9B5AE"/>
+<text x="322.9" y="284.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="middle">R$ 0,63 mi</text>
+<defs><pattern id="transacao-rj-exemplo-desconto-h14" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="7" stroke="#B9B5AE" stroke-width="2"/></pattern></defs>
+<rect x="383.4" y="256.2" width="224.6" height="46.0" rx="0" fill="url(#transacao-rj-exemplo-desconto-h14)" stroke="#B9B5AE" stroke-width="1"/>
+<text x="495.7" y="284.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="middle">Desconto R$ 1,17 mi</text>
+<line x1="32.0" y1="316.2" x2="383.4" y2="316.2" stroke="#17191C" stroke-width="1.5"/>
+<line x1="32.0" y1="311.2" x2="32.0" y2="321.2" stroke="#17191C" stroke-width="1.5"/>
+<line x1="383.4" y1="311.2" x2="383.4" y2="321.2" stroke="#17191C" stroke-width="1.5"/>
+<text x="32.0" y="338.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="13" font-weight="600" fill="#17191C" text-anchor="start">Saldo R$ 1,83 mi, em até 120 meses</text>
+<rect x="32.0" y="357.2" width="4.0" height="4.0" rx="0" fill="#6E747B"/>
+<text x="46.0" y="364.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="normal" fill="#4B5159" text-anchor="start">O principal não pode ser reduzido (art. 6º, II).</text>
+<rect x="32.0" y="377.2" width="4.0" height="4.0" rx="0" fill="#6E747B"/>
+<text x="46.0" y="384.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="normal" fill="#4B5159" text-anchor="start">Pessoa natural, microempresa, empresa de pequeno porte e empresa em recuperação judicial: até 70% e</text>
+<text x="46.0" y="401.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="normal" fill="#4B5159" text-anchor="start">145 meses.</text>
+<rect x="32.0" y="414.1" width="4.0" height="4.0" rx="0" fill="#6E747B"/>
+<text x="46.0" y="421.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="normal" fill="#4B5159" text-anchor="start">Precatórios e créditos acumulados de ICMS podem quitar até 75% do débito do imposto, conforme ato</text>
+<text x="46.0" y="437.9" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="normal" fill="#4B5159" text-anchor="start">conjunto da PGE-RJ e da Secretaria de Fazenda.</text>
+<line x1="32.0" y1="459.9" x2="608.0" y2="459.9" stroke="#DCD9D3" stroke-width="1"/>
+<text x="32.0" y="481.9" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="start">Fonte: Exemplo ilustrativo do artigo, com números hipotéticos; Lei</text>
+<text x="32.0" y="498.0" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="start">Complementar (RJ) 233/2026, art. 5º, §§ 2º e 3º, e art. 6º, II.</text>
+<text x="608.0" y="481.9" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="500" fill="#4B5159" text-anchor="end">joaovictorataide.com.br</text>
+</svg>

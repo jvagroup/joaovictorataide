@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 527" width="640" height="527" role="img" aria-labelledby="transacao-teto-desconto-65-composicao-t transacao-teto-desconto-65-composicao-d">
+<title id="transacao-teto-desconto-65-composicao-t">Transação: o teto de 65% só aparece quando os acréscimos pesam mais</title>
+<desc id="transacao-teto-desconto-65-composicao-d">Duas barras de um débito de 1 milhão de reais, com uma linha vertical marcando o teto legal de 65% do total. Débito antigo: 400 mil de principal e 600 mil de multa, juros e encargos; o desconto máximo é de 600 mil, 60% do total, porque o principal não pode ser reduzido. Débito recente: 700 mil de principal e 300 mil de acréscimos; o desconto máximo cai para 300 mil, 30% do total.</desc>
+<rect width="640" height="527" fill="#FFFFFF"/>
+<text x="32.0" y="40.0" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="600" fill="#6E747B" text-anchor="start">TRIBUTÁRIO · TRANSAÇÃO</text>
+<text x="32.0" y="70.0" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="21" font-weight="600" fill="#17191C" text-anchor="start">Transação: o teto de 65% só aparece quando os</text>
+<text x="32.0" y="96.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="21" font-weight="600" fill="#17191C" text-anchor="start">acréscimos pesam mais</text>
+<line x1="32.0" y1="114.2" x2="608.0" y2="114.2" stroke="#DCD9D3" stroke-width="1"/>
+<text x="32.0" y="172.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="13.5" font-weight="600" fill="#17191C" text-anchor="start">Débito antigo: R$ 1.000.000</text>
+<rect x="32.0" y="184.2" width="230.4" height="46.0" rx="0" fill="#7A1F1A"/>
+<text x="147.2" y="212.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Principal R$ 400 mil</text>
+<defs><pattern id="transacao-teto-desconto-65-composicao-h7" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="7" stroke="#B9B5AE" stroke-width="2"/></pattern></defs>
+<rect x="262.4" y="184.2" width="345.6" height="46.0" rx="0" fill="url(#transacao-teto-desconto-65-composicao-h7)" stroke="#B9B5AE" stroke-width="1"/>
+<text x="596.0" y="212.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="end">Acréscimos R$ 600 mil</text>
+<text x="32.0" y="252.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="500" fill="#4B5159" text-anchor="start">Desconto máximo R$ 600 mil = 60% do total</text>
+<text x="32.0" y="286.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="13.5" font-weight="600" fill="#17191C" text-anchor="start">Débito recente: R$ 1.000.000</text>
+<rect x="32.0" y="298.2" width="403.2" height="46.0" rx="0" fill="#7A1F1A"/>
+<text x="233.6" y="326.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Principal R$ 700 mil</text>
+<defs><pattern id="transacao-teto-desconto-65-composicao-h14" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="7" stroke="#B9B5AE" stroke-width="2"/></pattern></defs>
+<rect x="435.2" y="298.2" width="172.8" height="46.0" rx="0" fill="url(#transacao-teto-desconto-65-composicao-h14)" stroke="#B9B5AE" stroke-width="1"/>
+<text x="596.0" y="326.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="600" fill="#17191C" text-anchor="end">Acréscimos R$ 300 mil</text>
+<text x="32.0" y="366.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12.5" font-weight="500" fill="#4B5159" text-anchor="start">Desconto máximo R$ 300 mil = 30% do total</text>
+<line x1="406.4" y1="144.2" x2="406.4" y2="366.2" stroke="#17191C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="406.4" y="140.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="600" fill="#17191C" text-anchor="middle">Teto legal: 65% do total</text>
+<rect x="32" y="391.25" width="14" height="12" fill="url(#transacao-teto-desconto-65-composicao-h7)" stroke="#B9B5AE"/>
+<text x="52.0" y="401.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#4B5159" text-anchor="start">Parte que pode ser descontada (multa, juros e encargos)</text>
+<text x="32.0" y="426.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="normal" fill="#4B5159" text-anchor="start">O principal não pode ser reduzido (Lei 13.988/2020, art. 11, § 2º). Por isso o desconto nunca passa do</text>
+<text x="32.0" y="443.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="12" font-weight="normal" fill="#4B5159" text-anchor="start">valor dos acréscimos, mesmo quando o edital anuncia 65%.</text>
+<line x1="32.0" y1="467.1" x2="608.0" y2="467.1" stroke="#DCD9D3" stroke-width="1"/>
+<text x="32.0" y="489.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="start">Fonte: Exemplo ilustrativo do artigo, com números hipotéticos; Lei 13.988/2020,</text>
+<text x="32.0" y="505.2" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="normal" fill="#6E747B" text-anchor="start">art. 11, §§ 2º e 3º.</text>
+<text x="608.0" y="489.1" font-family="'Charis SIL', Charis, Charter, 'Bitstream Charter', Georgia, serif" font-size="11.5" font-weight="500" fill="#4B5159" text-anchor="end">joaovictorataide.com.br</text>
+</svg>
