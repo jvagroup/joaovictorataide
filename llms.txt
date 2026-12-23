@@ -41,6 +41,10 @@ https://joaovictorataide.com.br/servicos/
   Regime tributário e modelo societário para médicos: PF ou PJ, regime, equiparação hospitalar e holding médica.
 - https://joaovictorataide.com.br/servicos/diagnostico-tributario-rural.html
   Diagnóstico tributário rural: PF, PJ ou holding rural, Funrural, ITR, créditos e sucessão.
+- https://joaovictorataide.com.br/servicos/revisao-contratos-cbs-ibs-reforma-tributaria.html
+  Revisão de contratos para a CBS e o IBS: Cláusula de tributos, preço com imposto por fora, crédito do cliente e split payment.
+- https://joaovictorataide.com.br/servicos/creditos-pis-cofins-estoque-transicao-cbs-2027.html
+  Créditos de PIS, Cofins e estoque na transição para a CBS: Saldo credor, estoque de abertura, devoluções e o que precisa estar escriturado.
 
 ## Como o site está organizado
 
@@ -151,6 +155,10 @@ Páginas sobre a realidade tributária, imobiliária ou portuária de cada local
 - Holding familiar e ITCMD em Aracaju (Jardins): https://joaovictorataide.com.br/blog/aracaju-jardins-holding-familiar-itcmd-sergipe.html
 - Imóveis no litoral do Ceará: Preá https://joaovictorataide.com.br/blog/advogado-imobiliario-prea-cruz-ce.html · Jericoacoara https://joaovictorataide.com.br/blog/advogado-imobiliario-jericoacoara-ce.html · Icaraí de Amontada https://joaovictorataide.com.br/blog/advogado-imobiliario-icarai-de-amontada-ce.html · Cumbuco https://joaovictorataide.com.br/blog/advogado-imobiliario-cumbuco-ce.html · Taíba https://joaovictorataide.com.br/blog/advogado-imobiliario-taiba-ce.html
 - Portos e tributos no Ceará: Fortaleza, marítimo e portuário https://joaovictorataide.com.br/blog/advogado-maritimo-fortaleza-ce.html · Pecém https://joaovictorataide.com.br/blog/advogado-portuario-pecem-ce.html · Fortaleza, tributário https://joaovictorataide.com.br/blog/advogado-tributarista-fortaleza-ce.html
+- [Advogado tributarista em Niterói: empresas e execução fiscal](https://joaovictorataide.com.br/servicos/advogado-tributarista-niteroi.html): Defesa em execução fiscal, ISS municipal e preparação para a CBS e o IBS em 2027 para empresas de Niterói e São Gonçalo, com atendimento por vídeo.
+- [Advogado tributarista em Duque de Caxias para a indústria](https://joaovictorataide.com.br/servicos/advogado-tributarista-duque-de-caxias.html): Créditos de ICMS, PIS e Cofins, retenções, contratos com a cadeia da Reduc e a transição para a CBS e o IBS, para indústrias e fornecedores de Caxias.
+- [Porto do Açu: ZPE, RioComex e tributos em São João da Barra](https://joaovictorataide.com.br/servicos/porto-do-acu-zpe-comercio-exterior-sao-joao-da-barra.html): Como a ZPE do Açu, o recinto alfandegado do porto e o RioComex funcionam para quem importa, exporta ou se instala em São João da Barra.
+- [Onde atendemos: cidades e portos atendidos](https://joaovictorataide.com.br/servicos/onde-atendemos.html): Lista das páginas locais e das cidades atendidas a partir da Barra da Tijuca.
 
 ## Notícias
 
